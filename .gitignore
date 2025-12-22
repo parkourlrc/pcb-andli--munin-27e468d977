@@ -178,3 +178,6 @@ zephyr_workspace/munin_app/build/
 *.bin
 *.map
 *.uf2
+
+# Claude Code
+.claude/
